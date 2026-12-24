@@ -18,13 +18,13 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.3.0",
-          "buildVersion": "4",
-          "date": "2026-12-24T07:13:38Z",
-          "localizedDescription": "四个底部标签：首页收藏、资源库、播放记录、设置。文件夹和影片分别收藏；资源库直接浏览 115 根目录并按需进入子文件夹；播放记录支持续播。",
+          "version": "0.3.1",
+          "buildVersion": "5",
+          "date": "2026-12-24T07:28:09Z",
+          "localizedDescription": "资源库改为从 115 网盘根目录 CID 0 开始浏览，显示整个网盘根目录；旧版女优目录 CID 自动迁移到网盘根目录。",
           "downloadURL": "https://ghproxy.net/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 8843075,
-          "sha256": "0f6d1ed989c21b2e1b79e7228d9d7f2280f535255eea50d1e4dd755bd58eff41",
+          "size": 8843437,
+          "sha256": "e5d0dc4960a3cc15a13803b21bf2b1f52483e7762652f191954e5487783c8863",
           "minOSVersion": "16.0"
         }
       ]
