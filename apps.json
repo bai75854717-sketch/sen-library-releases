@@ -18,6 +18,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.2",
+          "buildVersion": "17",
+          "date": "2026-12-24T14:24:07Z",
+          "localizedDescription": "0.9.2 播放器稳定性与动画优化：封面缩略图直接放大到全屏加载海报，不再整行放大；改用全屏覆盖层播放，避开导航栏/TabBar 同时隐藏时的 zoom 过渡问题；增加加载海报淡出、去除重复 seek、关闭异常刷新率调度，并降低缓冲与封面内存占用。全面检查了玩家手势、进度保存、115 地址缓存、封面缓存和授权刷新逻辑。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
+          "size": 13837086,
+          "sha256": "d5109f6681a1d2e27a0e5ee1f93b7dc179116688b6b894d6b9dd8be409cec179",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.9.1",
           "buildVersion": "16",
           "date": "2026-12-24T14:00:27Z",
