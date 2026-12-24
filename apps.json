@@ -18,13 +18,13 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.5.0",
-          "buildVersion": "9",
-          "date": "2026-12-24T09:28:51Z",
-          "localizedDescription": "封面改为读取 115 各目录「封面」文件夹：视频同名图片作为视频封面，cover 图片作为女优/文件夹封面；封面按需缓存本地，设置页新增封面缓存看板和手动清除。",
-          "downloadURL": "https://ghproxy.net/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 8953078,
-          "sha256": "d104614af036504013bd7b8558c3eb2688be6c2eea8c44a7e9337d3f7cc980f7",
+          "version": "0.6.0",
+          "buildVersion": "10",
+          "date": "2026-12-24T11:27:41Z",
+          "localizedDescription": "播放器替换为内置 VLCKit 3.7.3，支持 5 秒网络缓存、暂停/继续、进度条与画面左右拖动，保留续播历史；App 移除全部内置封面/头像，仅读取 115 各目录「封面」文件夹，并已迁移 55 张视频封面和 5 张女优封面。",
+          "downloadURL": "https://ghproxy.net/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/v0.6.0/SenLibrary-unsigned.ipa",
+          "size": 47674520,
+          "sha256": "d8c572f35a0666076bc81cddc4e197fbbd81644ce6181ee40da855531f4a57b5",
           "minOSVersion": "16.0"
         }
       ]
