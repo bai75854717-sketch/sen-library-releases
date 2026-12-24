@@ -18,6 +18,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.9.1",
+          "buildVersion": "16",
+          "date": "2026-12-24T14:00:27Z",
+          "localizedDescription": "0.9.1 修正播放器手势层铺满全屏，让单击显隐 UI、双击暂停、拖动快进后退与左边缘侧滑在所有区域都能触发。其余沿用 0.9.0：旧格式视频原文件直连 + KSMEPlayer 修复抖动，暂停与进度条同一行，旋转移到右上角，地址缓存与点击预取，iOS 18+ 卡片放大进入全屏，界面改为雾青灰主题。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
+          "size": 13836369,
+          "sha256": "113d09b7095f628fa5c818e381c0c2ef02ad47a79e1853d59ec7c23960efcc02",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.9.0",
           "buildVersion": "15",
           "date": "2026-12-24T13:53:04Z",
