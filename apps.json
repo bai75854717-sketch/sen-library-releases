@@ -22,7 +22,7 @@
           "buildVersion": "10",
           "date": "2026-12-24T11:27:41Z",
           "localizedDescription": "播放器替换为内置 VLCKit 3.7.3，支持 5 秒网络缓存、暂停/继续、进度条与画面左右拖动，保留续播历史；App 移除全部内置封面/头像，仅读取 115 各目录「封面」文件夹，并已迁移 55 张视频封面和 5 张女优封面。",
-          "downloadURL": "https://ghproxy.net/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/v0.6.0/SenLibrary-unsigned.ipa",
+          "downloadURL": "https://ghproxy.net/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
           "size": 47674520,
           "sha256": "d8c572f35a0666076bc81cddc4e197fbbd81644ce6181ee40da855531f4a57b5",
           "minOSVersion": "16.0"
