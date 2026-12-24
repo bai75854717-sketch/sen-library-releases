@@ -1,0 +1,34 @@
+{
+  "name": "YG SenLibrary",
+  "subtitle": "SenLibrary updates",
+  "description": "Private 115 media library",
+  "iconURL": "https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/icon.png",
+  "tintColor": "#D94F70",
+  "identifier": "com.yg.senlibrary.source",
+  "version": 1,
+  "apps": [
+    {
+      "name": "SenLibrary",
+      "bundleIdentifier": "com.yg.senlibrary",
+      "developerName": "YG",
+      "subtitle": "115 私人影音库",
+      "localizedDescription": "YG 私人 115 媒体库",
+      "iconURL": "https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/icon.png",
+      "tintColor": "#D94F70",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-12-24T03:47:32Z",
+          "localizedDescription": "Initial release",
+          "downloadURL": "https://github.com/bai75854717-sketch/sen-library-releases/releases/download/v0.1.0/SenLibrary.ipa",
+          "size": 8737462,
+          "sha256": "f52ae5b046a38b7efa47922a6ae6672157c6cce1a042a3ed52c5ea2634d0895b",
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
