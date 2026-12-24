@@ -18,13 +18,13 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.2.1",
-          "buildVersion": "3",
-          "date": "2026-12-24T05:57:42Z",
-          "localizedDescription": "修复下拉刷新偶发“已取消”；合并重复同步请求；取消不再误报；同步请求自动重试一次。",
+          "version": "0.3.0",
+          "buildVersion": "4",
+          "date": "2026-12-24T07:13:38Z",
+          "localizedDescription": "四个底部标签：首页收藏、资源库、播放记录、设置。文件夹和影片分别收藏；资源库直接浏览 115 根目录并按需进入子文件夹；播放记录支持续播。",
           "downloadURL": "https://ghproxy.net/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 8769534,
-          "sha256": "a464956178316e4155e41262be1cc4284ebf06f0a3422e9be5c8c21f98c11133",
+          "size": 8843075,
+          "sha256": "0f6d1ed989c21b2e1b79e7228d9d7f2280f535255eea50d1e4dd755bd58eff41",
           "minOSVersion": "16.0"
         }
       ]
