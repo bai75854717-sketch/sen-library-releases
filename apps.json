@@ -18,13 +18,13 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.1.0",
-          "buildVersion": "1",
-          "date": "2026-12-24T03:47:32Z",
-          "localizedDescription": "Initial release",
+          "version": "0.2.0",
+          "buildVersion": "2",
+          "date": "2026-12-24T05:30:23Z",
+          "localizedDescription": "同步更新：显示全部女优并置顶 5 位；启动、回前台、下拉刷新都会读取最新目录和作品；缓存离线显示；自动刷新 115 登录凭证。",
           "downloadURL": "https://ghproxy.net/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 8737462,
-          "sha256": "f52ae5b046a38b7efa47922a6ae6672157c6cce1a042a3ed52c5ea2634d0895b",
+          "size": 8765202,
+          "sha256": "87e5e3c8862db41ccd9e75542ed2b93fd18150f5fb4706b13fbda21271bec3c2",
           "minOSVersion": "16.0"
         }
       ]
