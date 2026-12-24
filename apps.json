@@ -18,13 +18,13 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.3.1",
-          "buildVersion": "5",
-          "date": "2026-12-24T07:28:09Z",
-          "localizedDescription": "资源库改为从 115 网盘根目录 CID 0 开始浏览，显示整个网盘根目录；旧版女优目录 CID 自动迁移到网盘根目录。",
+          "version": "0.3.2",
+          "buildVersion": "6",
+          "date": "2026-12-24T07:45:12Z",
+          "localizedDescription": "MP4、MOV、M4V 优先使用 115 原文件直连地址，减少云端解码等待；直连地址获取失败时自动回退云端播放地址。",
           "downloadURL": "https://ghproxy.net/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 8843437,
-          "sha256": "e5d0dc4960a3cc15a13803b21bf2b1f52483e7762652f191954e5487783c8863",
+          "size": 8845320,
+          "sha256": "1d057d75f26727957164d58644ca5515aac0917ff3ffaa8afb37aaa02489491e",
           "minOSVersion": "16.0"
         }
       ]
