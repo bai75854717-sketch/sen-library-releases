@@ -18,6 +18,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.6.2",
+          "buildVersion": "12",
+          "date": "2026-12-24T12:17:03Z",
+          "localizedDescription": "资源库目录和文件夹内容改为本地持久缓存，重新打开 App 不再重复读取 115，下拉刷新才重新拉取并替换旧缓存；移除读取提示。播放器移除获取播放地址提示，修复暂停按钮，进度条改为液态玻璃，右下角加入旋转按钮并移除拖动提示。首页移除左上角首页标题，内容居中。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
+          "size": 47712860,
+          "sha256": "1046ef25a4e622ef8865f57ecff9821e9ea5b908b72f0f1796e46d5857d8b64b",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.6.1",
           "buildVersion": "11",
           "date": "2026-12-24T11:54:56Z",
