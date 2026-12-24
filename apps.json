@@ -22,7 +22,7 @@
           "buildVersion": "1",
           "date": "2026-12-24T03:47:32Z",
           "localizedDescription": "Initial release",
-          "downloadURL": "https://bai75854717-sketch.github.io/sen-library-releases/SenLibrary.ipa",
+          "downloadURL": "https://ghproxy.net/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
           "size": 8737462,
           "sha256": "f52ae5b046a38b7efa47922a6ae6672157c6cce1a042a3ed52c5ea2634d0895b",
           "minOSVersion": "16.0"
