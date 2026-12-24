@@ -18,13 +18,13 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.3.2",
-          "buildVersion": "6",
-          "date": "2026-12-24T07:45:12Z",
-          "localizedDescription": "MP4、MOV、M4V 优先使用 115 原文件直连地址，减少云端解码等待；直连地址获取失败时自动回退云端播放地址。",
+          "version": "0.4.0",
+          "buildVersion": "7",
+          "date": "2026-12-24T08:05:12Z",
+          "localizedDescription": "全面更新 iOS 26 液态玻璃视觉；资源库改为白色底，视频预览图改为长圆角矩形并约占整行四分之一宽度，影片信息放在右侧并与预览图上下居中。",
           "downloadURL": "https://ghproxy.net/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 8845320,
-          "sha256": "1d057d75f26727957164d58644ca5515aac0917ff3ffaa8afb37aaa02489491e",
+          "size": 8873222,
+          "sha256": "20bb910aa492e8ccd52858c1f3b80ba89debfd6371ff9e80e148657a6a286e1d",
           "minOSVersion": "16.0"
         }
       ]
