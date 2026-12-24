@@ -18,13 +18,13 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.4.0",
-          "buildVersion": "7",
-          "date": "2026-12-24T08:05:12Z",
-          "localizedDescription": "全面更新 iOS 26 液态玻璃视觉；资源库改为白色底，视频预览图改为长圆角矩形并约占整行四分之一宽度，影片信息放在右侧并与预览图上下居中。",
+          "version": "0.4.1",
+          "buildVersion": "8",
+          "date": "2026-12-24T08:17:56Z",
+          "localizedDescription": "所有页面统一改为白色浅色液态玻璃；资源库视频预览图改为横向圆角矩形，宽度约占整行四分之一，右侧影片信息与预览图垂直居中。",
           "downloadURL": "https://ghproxy.net/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 8873222,
-          "sha256": "20bb910aa492e8ccd52858c1f3b80ba89debfd6371ff9e80e148657a6a286e1d",
+          "size": 8874888,
+          "sha256": "e9c169eadfe1927c8751656633ddd19dac20e9eb5d6fcbb2fdc49dcf3fcc7b02",
           "minOSVersion": "16.0"
         }
       ]
