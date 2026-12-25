@@ -1,22 +1,32 @@
 {
-  "name": "YG SenLibrary",
-  "subtitle": "SenLibrary updates",
+  "name": "Privé",
+  "subtitle": "Privé updates",
   "description": "Private 115 media library",
   "iconURL": "https://bai75854717-sketch.github.io/sen-library-releases/icon.png",
-  "tintColor": "#5C858F",
+  "tintColor": "#111111",
   "identifier": "com.yg.senlibrary.source",
   "version": 1,
   "apps": [
     {
-      "name": "SenLibrary",
+      "name": "Privé",
       "bundleIdentifier": "com.yg.senlibrary",
       "developerName": "YG",
-      "subtitle": "115 私人影音库",
-      "localizedDescription": "YG 私人 115 媒体库",
+      "subtitle": "私人影音库",
+      "localizedDescription": "Privé 私人 115 媒体库",
       "iconURL": "https://bai75854717-sketch.github.io/sen-library-releases/icon.png",
-      "tintColor": "#5C858F",
+      "tintColor": "#111111",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.12.0",
+          "buildVersion": "21",
+          "date": "2026-12-25T02:58:00Z",
+          "localizedDescription": "0.12.0：应用更名为 Privé，使用新的应用图标，整体改为黑白灰配色，保留黑底播放器和 M2 播放能力。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
+          "size": 14477741,
+          "sha256": "d19c9a894f361f22a10dfb759119b4bb854a5297a49c58838ebcac76b766786d",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.11.0",
           "buildVersion": "20",
