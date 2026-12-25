@@ -18,6 +18,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.11.0",
+          "buildVersion": "20",
+          "date": "2026-12-25T02:48:00Z",
+          "localizedDescription": "0.11.0 M2：新增音频轨切换、主副字幕、字幕延迟/缩放、外挂字幕地址加载；新增媒体信息面板；播放结束可重试，并可切换上一集/下一集。补齐 iso、vob、mts、asf、dat、f4v、ogv、ogm、divx 等格式可见性，播放结束和旋转返回流程也做了优化；修复从横屏返回后页面短暂横向显示再转回竖屏的问题。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
+          "size": 13977124,
+          "sha256": "471e5fc0f199edc3c2e1dc7d840d68a6c22dd4dd28f80cbd291166cb7109d7da",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.10.0",
           "buildVersion": "19",
           "date": "2026-12-25T02:18:00Z",
