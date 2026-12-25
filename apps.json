@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.17.5",
-          "buildVersion": "50",
-          "date": "2026-12-25T11:30:00Z",
-          "localizedDescription": "0.17.5：修正 KSME HTTP 参数；KSAV 自动等待缓冲；前向缓冲 30 秒、最大缓冲 120 秒；错误日志补充底层错误。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.17.5/SenLibrary-0.17.5.ipa",
-          "size": 14457055,
-          "sha256": "7a144d6e3efa252cb8a3feb1144ac58e72e2f426fa67647b035d88cc5e678892",
+          "version": "0.17.6",
+          "buildVersion": "51",
+          "date": "2026-12-25T11:45:00Z",
+          "localizedDescription": "0.17.6：MP4 恢复原生 AVPlayer 修复 4K 卡顿；新增进度条左上视频信息（分辨率/FPS/码率/编码）；暂停与上下集移动到进度条下方；进度条独立一行。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.17.6/SenLibrary-0.17.6.ipa",
+          "size": 14488739,
+          "sha256": "0e33395212d46f4d9317fe30fa6d48787e59e143e2f004847b4ea2412e5eb24d",
           "minOSVersion": "16.0"
         }
       ]
