@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.15.7",
-          "buildVersion": "34",
-          "date": "2026-12-25T09:00:00Z",
-          "localizedDescription": "0.15.7：修复回到桌面再回来画面停住。后台记录并暂停，前台激活 AVAudioSession、强制外部 resize、mpv_wakeup 后恢复原播放状态，并处理音频中断。旋转时暂停 Metal layer 更新，transition 完成后只做一次 resize，减少扭曲过渡。保留 iOS external resize 的 autofit 重定向。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.7/SenLibrary-0.15.7.ipa",
-          "size": 14500806,
-          "sha256": "e04c84e84315bf48baab8dd94683e88829b0b2f39c9d9b268a88453fdffbf151",
+          "version": "0.15.8",
+          "buildVersion": "35",
+          "date": "2026-12-25T09:08:00Z",
+          "localizedDescription": "0.15.8：旋转时在同一个 coordinator 动画中更新 Metal layer 并触发 mpv external resize，让视频和 UI 在同一过渡里一起转；不再等 rotation 完成才 resize，减少 UI 已转完但视频停顿一拍的观感。保留后台恢复和 autofit 重定向修复。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.8/SenLibrary-0.15.8.ipa",
+          "size": 14501292,
+          "sha256": "a26d11d10847971a6d54dd6283ea54840ac27792d89b235e13842145be8850ca",
           "minOSVersion": "16.0"
         }
       ]
