@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.16.0",
-          "buildVersion": "28",
-          "date": "2026-12-25T04:33:00Z",
-          "localizedDescription": "0.16.0：以 SenPlayer 6.3.1 作为播放器底包的 Privé 升级版。保留原 Bundle ID com.yg.senlibrary，可从 0.15.0 直接升级。应用名 Privé、新图标、深色界面；保留 SenPlayer 全部播放器功能。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.16.0/PriveUpgrade-0.16.0.ipa",
-          "size": 74331652,
-          "sha256": "beea4da05375976f095fac6c7ee5939bf4ed195afa0467a2185ea29bf9ea657d",
+          "version": "0.17.0",
+          "buildVersion": "29",
+          "date": "2026-12-25T05:45:00Z",
+          "localizedDescription": "0.17.0：加入首页切换 hook，启动时尝试把当前选中的 115 驱动设为默认首页；保留 SenPlayer 自带海报墙、播放器、主题和动画。封面旧规则适配尚未接入。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.17.0/PriveHome-0.17.0.ipa",
+          "size": 73667248,
+          "sha256": "80cbeb5f911a9736b7b9e2a4c49e5a6c6573b78a32e841c14ae73d865880c49b",
           "minOSVersion": "16.4"
         }
       ]
