@@ -18,6 +18,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.13.0",
+          "buildVersion": "22",
+          "date": "2026-12-25T03:12:00Z",
+          "localizedDescription": "0.13.0：修复横竖屏切换后视频图层尺寸不更新、画面缩到左下角的问题；退出播放器改为先触发竖屏并立即关闭，减少返回等待。ISO 原盘改为优先走 115 云端转码流，转码失败再回退原文件直连；保留 Privé 黑白灰主题、新图标和 M2 播放功能。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
+          "size": 14479403,
+          "sha256": "81c4e32d3482a045e828f5bde624eee092d923473548e11fb2d4ccd184a61d9f",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.12.0",
           "buildVersion": "21",
           "date": "2026-12-25T02:58:00Z",
