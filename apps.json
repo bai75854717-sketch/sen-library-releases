@@ -18,6 +18,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.13.2",
+          "buildVersion": "24",
+          "date": "2026-12-25T03:19:00Z",
+          "localizedDescription": "0.13.2：进入播放器默认竖屏；横竖屏切换后重新同步视频图层尺寸和 drawableSize，修正画面缩回左下角；横屏退出时先发起竖屏更新并立即关闭，不再重复等待方向动画。ISO 继续优先走 115 云端转码。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary-0.13.2.ipa",
+          "size": 14475975,
+          "sha256": "f079fcf48843799265f7c7cb32695c2a62646c7328112e2b177d9783d6508676",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.13.1",
           "buildVersion": "23",
           "date": "2026-12-25T03:14:00Z",
