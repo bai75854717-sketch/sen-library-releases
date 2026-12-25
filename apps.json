@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.16.2",
-          "buildVersion": "42",
-          "date": "2026-12-25T10:30:00Z",
-          "localizedDescription": "0.16.2：修正原生 AVPlayerViewController 子视图的 Auto Layout，确保视频层铺满播放器；MP4/M4V/MOV/M3U8 由 AVKit 原生处理旋转，MKV 仍走 libmpv。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.16.2/SenLibrary-0.16.2.ipa",
-          "size": 14522804,
-          "sha256": "06a7a90fc78ba3db6cdeaa07bfc86ff4fffb9d9ed6419c8c1ba901156a8a9066",
+          "version": "0.16.3",
+          "buildVersion": "43",
+          "date": "2026-12-25T10:42:00Z",
+          "localizedDescription": "0.16.3：优化其他格式。MP4/M4V/MOV/M3U8/TS/M2TS/3GP 走原生 AVPlayer；MKV 等 libmpv 路径增加缓存、预读、网络超时、framedrop、自动字幕探测和更短的旋转快照残留时间。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.16.3/SenLibrary-0.16.3.ipa",
+          "size": 14522722,
+          "sha256": "1101184a03a28e6d4badeb50b462d834443e0c755b516def44206d5c34c4906b",
           "minOSVersion": "16.0"
         }
       ]
