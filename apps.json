@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.18.1",
-          "buildVersion": "53",
-          "date": "2026-12-25T12:07:00Z",
-          "localizedDescription": "0.18.1：本地 HTTP 预缓存代理（512MB 预读、磁盘缓存）；进度条增加已缓存范围；拖动到对应时间点按需生成缩略图，MP4 用 AVAssetImageGenerator，其他格式用 FFmpeg，缩略图落盘缓存。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.18.1/SenLibrary-0.18.1.ipa",
-          "size": 14534617,
-          "sha256": "30fcbdc737a0de8cf897ee94cf04ac9debf848c597cc83f57e69161349f60485",
+          "version": "0.19.0",
+          "buildVersion": "54",
+          "date": "2026-12-25T12:30:00Z",
+          "localizedDescription": "0.19.0：播放器内核切换为 MPVKit/libmpv；VideoToolbox 硬解、MPV 磁盘缓存、60 秒预读。SenPlayer 架构重构第一阶段。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.19.0/SenLibrary-0.19.0.ipa",
+          "size": 14541726,
+          "sha256": "6cb818e5723dc2386dbdd77e5701a94afeb629569afbb9c617f49f6ea1253cc0",
           "minOSVersion": "16.0"
         }
       ]
