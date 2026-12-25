@@ -9,22 +9,22 @@
   "apps": [
     {
       "name": "Privé",
-      "bundleIdentifier": "com.wuziqi.SenPlayer",
+      "bundleIdentifier": "com.yg.senlibrary",
       "developerName": "YG",
-      "subtitle": "SenPlayer 底包",
+      "subtitle": "SenPlayer 底包升级",
       "localizedDescription": "Privé 播放器，基于 SenPlayer 6.3.1 底包",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/icon.png",
       "tintColor": "#111111",
       "category": "entertainment",
       "versions": [
         {
-          "version": "6.3.1",
-          "buildVersion": "6.3.1",
-          "date": "2026-12-25T04:20:00Z",
-          "localizedDescription": "Privé SenPlayer 底包：保留 SenPlayer 6.3.1 全部播放器功能，应用名改为 Privé，替换给出的图标，并强制深色界面。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-senplayer-6.3.1/PriveSenPlayer-6.3.1.ipa",
-          "size": 74331632,
-          "sha256": "fd087ad39cae75cbf5bb756dcd6a1c60b2927aa840f7aca20179c09d194728dd",
+          "version": "0.16.0",
+          "buildVersion": "28",
+          "date": "2026-12-25T04:33:00Z",
+          "localizedDescription": "0.16.0：以 SenPlayer 6.3.1 作为播放器底包的 Privé 升级版。保留原 Bundle ID com.yg.senlibrary，可从 0.15.0 直接升级。应用名 Privé、新图标、深色界面；保留 SenPlayer 全部播放器功能。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.16.0/PriveUpgrade-0.16.0.ipa",
+          "size": 74331652,
+          "sha256": "beea4da05375976f095fac6c7ee5939bf4ed195afa0467a2185ea29bf9ea657d",
           "minOSVersion": "16.4"
         }
       ]
