@@ -1,7 +1,7 @@
 {
   "name": "Privé",
   "subtitle": "Privé updates",
-  "description": "Private 115 media library",
+  "description": "Privé built on SenPlayer",
   "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/icon.png",
   "tintColor": "#111111",
   "identifier": "com.yg.senlibrary.source",
@@ -9,183 +9,23 @@
   "apps": [
     {
       "name": "Privé",
-      "bundleIdentifier": "com.yg.senlibrary",
+      "bundleIdentifier": "com.wuziqi.SenPlayer",
       "developerName": "YG",
-      "subtitle": "私人影音库",
-      "localizedDescription": "Privé 私人 115 媒体库",
+      "subtitle": "SenPlayer 底包",
+      "localizedDescription": "Privé 播放器，基于 SenPlayer 6.3.1 底包",
       "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/icon.png",
       "tintColor": "#111111",
-      "category": "utilities",
+      "category": "entertainment",
       "versions": [
         {
-          "version": "0.15.0",
-          "buildVersion": "27",
-          "date": "2026-12-25T04:00:00Z",
-          "localizedDescription": "0.15.0 根据诊断日志修复：mpv 的 loadfile start 选项必须是整数，之前传入小数导致所有续播视频和旋转重建时直接报 invalid parameter；现改为整数秒。20 秒以内和时长未知的视频不走历史续播。横屏返回会等待竖屏切换完成再关闭播放器，避免先回到文件夹再旋转；保留诊断信息和旋转 surface 重建。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary-0.15.0.ipa",
-          "size": 14503126,
-          "sha256": "cc54e7e708d9b98bdde3c85e46b4daecf78fb39d61b3e4ae2c90cb6b35e8e5dc",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.14.1",
-          "buildVersion": "26",
-          "date": "2026-12-25T03:48:00Z",
-          "localizedDescription": "0.14.1 诊断版：在播放错误页面也增加诊断按钮，播放失败时仍可复制 mpv 日志、错误码和布局信息。保留 0.14.0 的旋转重建 surface、hwdec auto-safe、短视频不续播和 ISO 云端转码路径。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary-0.14.1.ipa",
-          "size": 14499673,
-          "sha256": "ac5f26f1ccc3ac0777e9e0e76707e62705cd6a3ba990903bbada8f3e00563ba7",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.14.0",
-          "buildVersion": "25",
-          "date": "2026-12-25T03:46:00Z",
-          "localizedDescription": "0.14.0 诊断版：播放器右上角菜单新增诊断信息，可复制 mpv 日志、加载错误、布局尺寸；播放失败时会保留具体错误。竖屏/横屏切换时重建 MPV surface，避免旧图层尺寸残留；hwdec 改为 auto-safe；20 秒以内视频不自动续播，减少短视频起播异常。这是诊断版，用于定位 11 秒视频、有封面视频和 ISO 问题。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary-0.14.0.ipa",
-          "size": 14500160,
-          "sha256": "b38e45c97e4dec54b4928489e29865efe05598b1e45f85b564508a40b612bb3c",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.13.2",
-          "buildVersion": "24",
-          "date": "2026-12-25T03:19:00Z",
-          "localizedDescription": "0.13.2：进入播放器默认竖屏；横竖屏切换后重新同步视频图层尺寸和 drawableSize，修正画面缩回左下角；横屏退出时先发起竖屏更新并立即关闭，不再重复等待方向动画。ISO 继续优先走 115 云端转码。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary-0.13.2.ipa",
-          "size": 14475975,
-          "sha256": "f079fcf48843799265f7c7cb32695c2a62646c7328112e2b177d9783d6508676",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.13.1",
-          "buildVersion": "23",
-          "date": "2026-12-25T03:14:00Z",
-          "localizedDescription": "0.13.1：播放器进入时默认先切到竖屏；横屏返回改为先发起竖屏更新并立即关闭，不再等待动画。继续修复横竖屏切换后的视频图层布局和 ISO 云端转码路径。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary-0.13.1.ipa",
-          "size": 14478875,
-          "sha256": "4dfde0c726028fb24c9da8637cb56f627babdbf422c81aa418631396e3539a9e",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.13.0",
-          "buildVersion": "22",
-          "date": "2026-12-25T03:12:00Z",
-          "localizedDescription": "0.13.0：修复横竖屏切换后视频图层尺寸不更新、画面缩到左下角的问题；退出播放器改为先触发竖屏并立即关闭，减少返回等待。ISO 原盘改为优先走 115 云端转码流，转码失败再回退原文件直连；保留 Privé 黑白灰主题、新图标和 M2 播放功能。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 14479403,
-          "sha256": "81c4e32d3482a045e828f5bde624eee092d923473548e11fb2d4ccd184a61d9f",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.12.0",
-          "buildVersion": "21",
-          "date": "2026-12-25T02:58:00Z",
-          "localizedDescription": "0.12.0：应用更名为 Privé，使用新的应用图标，整体改为黑白灰配色，保留黑底播放器和 M2 播放能力。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 14477741,
-          "sha256": "d19c9a894f361f22a10dfb759119b4bb854a5297a49c58838ebcac76b766786d",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.11.0",
-          "buildVersion": "20",
-          "date": "2026-12-25T02:48:00Z",
-          "localizedDescription": "0.11.0 M2：新增音频轨切换、主副字幕、字幕延迟/缩放、外挂字幕地址加载；新增媒体信息面板；播放结束可重试，并可切换上一集/下一集。补齐 iso、vob、mts、asf、dat、f4v、ogv、ogm、divx 等格式可见性，播放结束和旋转返回流程也做了优化；修复从横屏返回后页面短暂横向显示再转回竖屏的问题。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 13977124,
-          "sha256": "471e5fc0f199edc3c2e1dc7d840d68a6c22dd4dd28f80cbd291166cb7109d7da",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.10.0",
-          "buildVersion": "19",
-          "date": "2026-12-25T02:18:00Z",
-          "localizedDescription": "0.10.0 M1-lite：播放内核从 KSPlayer 切换到 libmpv 0.42 + FFmpeg 9.x，继续使用 SenLibrary 自定义播放器界面、手势和黑屏加载画面。115 原文件直链交给 mpv 解码，WMV/ASF、MKV、AVI、RMVB、TS 等格式改走 mpv 播放路径；WMV 稳定性等待真机验收。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 13885134,
-          "sha256": "b99493bc0d4075782231130e483ea60f5dc0eae6b8733223367b69c845e521c2",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.9.3",
-          "buildVersion": "18",
-          "date": "2026-12-24T14:50:00Z",
-          "localizedDescription": "0.9.3 修复加载阶段闪退，并调整加载画面：点开影片后先完成封面放大动画，随后全屏黑色，仅在中央显示加载圆圈和实时网速；播放器控制栏默认隐藏，点一下屏幕再显示。内置的 KSPlayer 已升级修补旧版 2.3.4 中空 codecpar、音频帧率除零、HDR 元数据溢出三处崩溃点。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 13836175,
-          "sha256": "2b2c0a835fc911ceab414aac7ceebcfd4bdd949e43eb826c6744756469e5310d",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.9.2",
-          "buildVersion": "17",
-          "date": "2026-12-24T14:24:07Z",
-          "localizedDescription": "0.9.2 播放器稳定性与动画优化：封面缩略图直接放大到全屏加载海报，不再整行放大；改用全屏覆盖层播放，避开导航栏/TabBar 同时隐藏时的 zoom 过渡问题；增加加载海报淡出、去除重复 seek、关闭异常刷新率调度，并降低缓冲与封面内存占用。全面检查了玩家手势、进度保存、115 地址缓存、封面缓存和授权刷新逻辑。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 13837086,
-          "sha256": "d5109f6681a1d2e27a0e5ee1f93b7dc179116688b6b894d6b9dd8be409cec179",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.9.1",
-          "buildVersion": "16",
-          "date": "2026-12-24T14:00:27Z",
-          "localizedDescription": "0.9.1 修正播放器手势层铺满全屏，让单击显隐 UI、双击暂停、拖动快进后退与左边缘侧滑在所有区域都能触发。其余沿用 0.9.0：旧格式视频原文件直连 + KSMEPlayer 修复抖动，暂停与进度条同一行，旋转移到右上角，地址缓存与点击预取，iOS 18+ 卡片放大进入全屏，界面改为雾青灰主题。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 13836369,
-          "sha256": "113d09b7095f628fa5c818e381c0c2ef02ad47a79e1853d59ec7c23960efcc02",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.9.0",
-          "buildVersion": "15",
-          "date": "2026-12-24T13:53:04Z",
-          "localizedDescription": "修复旧格式视频画面抖动：WMV/MKV/AVI/TS 等改用 115 原文件直连并交给 KSMEPlayer（FFmpeg）解码，不再走 115 云端转码；开启去隔行、关闭 HLS 自适应码率并扩大缓冲。播放器暂停移到进度条左侧同一行，旋转移到右上角；新增单击显示/隐藏 UI、双击暂停/继续、横向拖动快进后退、左边缘侧滑返回；iOS 18+ 从影片卡片放大进入全屏。播放地址缓存、点击预取、2 帧快速起播进一步缩短等待。界面从黑金改为雾青灰主题。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 13835950,
-          "sha256": "806c86764ef2ade9bd822d621ef82f3636da4fcba3c3e16c4673bed2cdf5246b",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.8.0",
-          "buildVersion": "14",
-          "date": "2026-12-24T13:27:08Z",
-          "localizedDescription": "播放器改为自定义 SenPlayer 风格界面：顶部固定显示时钟、实时网速和视频文件名；首次加载与缓冲只显示转圈，不再出现暂停页；横竖屏切换复用同一个播放画面，旋转后不再重新挂载或移出屏幕；保留播放/暂停、进度拖动、旋转按钮、收藏和 5 秒续播。移除倍速、画中画等未要求的入口；115 播放地址、请求头、资源缓存和无内置封面策略保持不变。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 13802338,
-          "sha256": "f7c4910b0f8058759f7c007398734a413eecc0f42d7516e74af2d1ca8984c245",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.7.0",
-          "buildVersion": "13",
-          "date": "2026-12-24T12:49:23Z",
-          "localizedDescription": "播放器整体从 VLCKit 替换为 KSPlayer（SenPlayer 同源内核），使用 KSPlayer 完整播放器界面。播放、暂停、拖动进度、缓冲、全屏、横竖屏切换、字幕和音轨改由播放器内核接管；保留 115 播放地址解析、请求头、收藏和播放历史续播。资源库缓存和首页样式沿用 0.6.2。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 13758684,
-          "sha256": "ee1d53248e660253f80eb4d2966713a6c0fe2598b2f5ac91fd09c09162a17d5e",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.6.2",
-          "buildVersion": "12",
-          "date": "2026-12-24T12:17:03Z",
-          "localizedDescription": "资源库目录和文件夹内容改为本地持久缓存，重新打开 App 不再重复读取 115，下拉刷新才重新拉取并替换旧缓存；移除读取提示。播放器移除获取播放地址提示，修复暂停按钮，进度条改为液态玻璃，右下角加入旋转按钮并移除拖动提示。首页移除左上角首页标题，内容居中。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 47712860,
-          "sha256": "1046ef25a4e622ef8865f57ecff9821e9ea5b908b72f0f1796e46d5857d8b64b",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "0.6.1",
-          "buildVersion": "11",
-          "date": "2026-12-24T11:54:56Z",
-          "localizedDescription": "修复播放器：隐藏白色导航栏，播放画面真正全屏，顶部改为黑色悬浮返回栏；修复视频已经播放但中间一直转圈的问题；封面缓存刷新时保留仍然有效的图片，返回文件夹不再重复下载缩略图。",
-          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
-          "size": 47681417,
-          "sha256": "443ee9d69239f97edc15eb10caeac2fd5addec0359e732a7a7a68455f0769089",
-          "minOSVersion": "16.0"
+          "version": "6.3.1",
+          "buildVersion": "6.3.1",
+          "date": "2026-12-25T04:20:00Z",
+          "localizedDescription": "Privé SenPlayer 底包：保留 SenPlayer 6.3.1 全部播放器功能，应用名改为 Privé，替换给出的图标，并强制深色界面。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-senplayer-6.3.1/PriveSenPlayer-6.3.1.ipa",
+          "size": 74331632,
+          "sha256": "fd087ad39cae75cbf5bb756dcd6a1c60b2927aa840f7aca20179c09d194728dd",
+          "minOSVersion": "16.4"
         }
       ]
     }
