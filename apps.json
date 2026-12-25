@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.15.8",
-          "buildVersion": "35",
-          "date": "2026-12-25T09:08:00Z",
-          "localizedDescription": "0.15.8：旋转时在同一个 coordinator 动画中更新 Metal layer 并触发 mpv external resize，让视频和 UI 在同一过渡里一起转；不再等 rotation 完成才 resize，减少 UI 已转完但视频停顿一拍的观感。保留后台恢复和 autofit 重定向修复。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.8/SenLibrary-0.15.8.ipa",
-          "size": 14501292,
-          "sha256": "a26d11d10847971a6d54dd6283ea54840ac27792d89b235e13842145be8850ca",
+          "version": "0.15.9",
+          "buildVersion": "36",
+          "date": "2026-12-25T09:17:00Z",
+          "localizedDescription": "0.15.9：参考 AVPlayer/系统播放器的旋转处理，旋转开始时把视频层无动画落到最终几何尺寸，不再让视频层随 UI 单独插值拉伸；整个播放器视图作为一个刚体旋转。保留 0.15.7 后台恢复与 0.15.6 autofit external resize。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.9/SenLibrary-0.15.9.ipa",
+          "size": 14500946,
+          "sha256": "d1f9637390a7214f16628a7c46ae5b57b1db99a5faa04f574428378b35f1ae2e",
           "minOSVersion": "16.0"
         }
       ]
