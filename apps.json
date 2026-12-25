@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.15.5",
-          "buildVersion": "32",
-          "date": "2026-12-25T08:35:00Z",
-          "localizedDescription": "0.15.5：旋转后的 resize 触发改到 viewDidLayoutSubviews 真正完成布局之后；0.15.4 在 SwiftUI 回调里可能读到旧 drawableSize，导致表面未重配、画面缩左下角。此版不再以视频轨 no/auto 触发重载。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.5/SenLibrary-0.15.5.ipa",
-          "size": 14507039,
-          "sha256": "d33701e5a62ff8ffe837ceb56b21f36046da880e32e102ccf5f32f627f5f035b",
+          "version": "0.15.6",
+          "buildVersion": "33",
+          "date": "2026-12-25T08:48:00Z",
+          "localizedDescription": "0.15.6：修复 iOS 上 external resize 从未触发的问题。之前使用的 android-surface-size 属性在 iOS MPVKit 中未编译；0.15.6 在构建后将 autofit 选项的存储偏移重定向到 mpv_vo_opts.android_surface_size，并通过 autofit 属性触发 VOCTRL_EXTERNAL_RESIZE，让 moltenvk_reconfig 重建 swapchain。不重置 vid、不重建 surface、不重新 loadfile。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.6/SenLibrary-0.15.6.ipa",
+          "size": 14496799,
+          "sha256": "9458da94730c713fcacb04c574b763b453ed29b5710169d456e951b557b03469",
           "minOSVersion": "16.0"
         }
       ]
