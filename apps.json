@@ -18,6 +18,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.13.1",
+          "buildVersion": "23",
+          "date": "2026-12-25T03:14:00Z",
+          "localizedDescription": "0.13.1：播放器进入时默认先切到竖屏；横屏返回改为先发起竖屏更新并立即关闭，不再等待动画。继续修复横竖屏切换后的视频图层布局和 ISO 云端转码路径。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
+          "size": 14478875,
+          "sha256": "4dfde0c726028fb24c9da8637cb56f627babdbf422c81aa418631396e3539a9e",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.13.0",
           "buildVersion": "22",
           "date": "2026-12-25T03:12:00Z",
