@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.17.0",
-          "buildVersion": "29",
-          "date": "2026-12-25T05:45:00Z",
-          "localizedDescription": "0.17.0：加入首页切换 hook，启动时尝试把当前选中的 115 驱动设为默认首页；保留 SenPlayer 自带海报墙、播放器、主题和动画。封面旧规则适配尚未接入。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.17.0/PriveHome-0.17.0.ipa",
-          "size": 73667248,
-          "sha256": "80cbeb5f911a9736b7b9e2a4c49e5a6c6573b78a32e841c14ae73d865880c49b",
+          "version": "0.18.0",
+          "buildVersion": "30",
+          "date": "2026-12-25T05:55:00Z",
+          "localizedDescription": "0.18.0：首页 hook 改为从 SenPlayer CoreData 的 XWebServer 实体查找 115 驱动服务器，并写入 selectedDriveServerId 与 defaultHomeCardId；同时把服务器列表写入 PriveHookDefaults.txt 便于确认。保留 SenPlayer 播放器、主题和动画；封面旧规则仍未接入。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.18.0/PriveHome-0.18.0.ipa",
+          "size": 73672838,
+          "sha256": "1c072e1c756f1be544a3f1c33aeb827673a8db95cbad76323480282fb16a6927",
           "minOSVersion": "16.4"
         }
       ]
