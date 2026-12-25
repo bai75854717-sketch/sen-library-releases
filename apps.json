@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.19.0",
-          "buildVersion": "54",
-          "date": "2026-12-25T12:30:00Z",
-          "localizedDescription": "0.19.0：播放器内核切换为 MPVKit/libmpv；VideoToolbox 硬解、MPV 磁盘缓存、60 秒预读。SenPlayer 架构重构第一阶段。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.19.0/SenLibrary-0.19.0.ipa",
-          "size": 14541726,
-          "sha256": "6cb818e5723dc2386dbdd77e5701a94afeb629569afbb9c617f49f6ea1253cc0",
+          "version": "0.19.1",
+          "buildVersion": "55",
+          "date": "2026-12-25T12:35:00Z",
+          "localizedDescription": "0.19.1：MPV 缓存条、视频信息和 MP4/MOV 拖动缩略图接入。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.19.1/SenLibrary-0.19.1.ipa",
+          "size": 14555867,
+          "sha256": "73deea510d2cc056b88365022f6700284df6ba4b350cb6989a8f03754dfd9c0e",
           "minOSVersion": "16.0"
         }
       ]
