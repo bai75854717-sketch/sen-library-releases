@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.15.10",
-          "buildVersion": "37",
-          "date": "2026-12-25T09:27:00Z",
-          "localizedDescription": "0.15.10：参考 MPVKit Demo 和现代 libmpv 播放器的输出配置，将 vo 从 legacy gpu 切到 gpu-next，并显式关闭 CAMetalLayer 的隐式 frame/bounds/position 动画。旋转时视频层直接落到最终几何尺寸，避免 gpu 输出在旋转中自行插值拉伸。保留后台恢复和 autofit external resize。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.10/SenLibrary-0.15.10.ipa",
-          "size": 14501631,
-          "sha256": "74c4718d45654a416c2df23a234ca9a3e3c22c2ca4c8c567bd27f2f1e190b40c",
+          "version": "0.15.11",
+          "buildVersion": "38",
+          "date": "2026-12-25T09:37:00Z",
+          "localizedDescription": "0.15.11：修复系统旋转快照不包含 CAMetalLayer 导致视频不随 UI 旋转的问题。关闭 framebufferOnly 和 masksToBounds，让旋转快照可以采样视频 drawable；保留 gpu-next、autofit external resize、后台恢复。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.11/SenLibrary-0.15.11.ipa",
+          "size": 14501836,
+          "sha256": "0fee52ea17e6a530cbcded0162af12c477ce956709620f1f5426caaa5adc992e",
           "minOSVersion": "16.0"
         }
       ]
