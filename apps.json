@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.15.6",
-          "buildVersion": "33",
-          "date": "2026-12-25T08:48:00Z",
-          "localizedDescription": "0.15.6：修复 iOS 上 external resize 从未触发的问题。之前使用的 android-surface-size 属性在 iOS MPVKit 中未编译；0.15.6 在构建后将 autofit 选项的存储偏移重定向到 mpv_vo_opts.android_surface_size，并通过 autofit 属性触发 VOCTRL_EXTERNAL_RESIZE，让 moltenvk_reconfig 重建 swapchain。不重置 vid、不重建 surface、不重新 loadfile。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.6/SenLibrary-0.15.6.ipa",
-          "size": 14496799,
-          "sha256": "9458da94730c713fcacb04c574b763b453ed29b5710169d456e951b557b03469",
+          "version": "0.15.7",
+          "buildVersion": "34",
+          "date": "2026-12-25T09:00:00Z",
+          "localizedDescription": "0.15.7：修复回到桌面再回来画面停住。后台记录并暂停，前台激活 AVAudioSession、强制外部 resize、mpv_wakeup 后恢复原播放状态，并处理音频中断。旋转时暂停 Metal layer 更新，transition 完成后只做一次 resize，减少扭曲过渡。保留 iOS external resize 的 autofit 重定向。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.7/SenLibrary-0.15.7.ipa",
+          "size": 14500806,
+          "sha256": "e04c84e84315bf48baab8dd94683e88829b0b2f39c9d9b268a88453fdffbf151",
           "minOSVersion": "16.0"
         }
       ]
