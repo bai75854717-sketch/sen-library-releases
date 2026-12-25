@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.15.4",
-          "buildVersion": "31",
-          "date": "2026-12-25T08:25:00Z",
-          "localizedDescription": "0.15.4：旋转后通过 mpv 的 android-surface-size/d3d11-composition-size 触发 VOCTRL_EXTERNAL_RESIZE，让 MoltenVK 重建 swapchain 并读取新的 drawableSize；不重置视频轨、不重建 surface、不重新 loadfile，修复旋转后画面缩到左下角或短暂变形的过渡。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.4/SenLibrary-0.15.4.ipa",
-          "size": 14507602,
-          "sha256": "45f1f15501594b8e1bbd077caadb7fc6875e91b127590972b1cf06352c9ba057",
+          "version": "0.15.5",
+          "buildVersion": "32",
+          "date": "2026-12-25T08:35:00Z",
+          "localizedDescription": "0.15.5：旋转后的 resize 触发改到 viewDidLayoutSubviews 真正完成布局之后；0.15.4 在 SwiftUI 回调里可能读到旧 drawableSize，导致表面未重配、画面缩左下角。此版不再以视频轨 no/auto 触发重载。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.5/SenLibrary-0.15.5.ipa",
+          "size": 14507039,
+          "sha256": "d33701e5a62ff8ffe837ceb56b21f36046da880e32e102ccf5f32f627f5f035b",
           "minOSVersion": "16.0"
         }
       ]
