@@ -18,6 +18,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.10.0",
+          "buildVersion": "19",
+          "date": "2026-12-25T02:18:00Z",
+          "localizedDescription": "0.10.0 M1-lite：播放内核从 KSPlayer 切换到 libmpv 0.42 + FFmpeg 9.x，继续使用 SenLibrary 自定义播放器界面、手势和黑屏加载画面。115 原文件直链交给 mpv 解码，WMV/ASF、MKV、AVI、RMVB、TS 等格式改走 mpv 播放路径；WMV 稳定性等待真机验收。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary.ipa",
+          "size": 13885134,
+          "sha256": "b99493bc0d4075782231130e483ea60f5dc0eae6b8733223367b69c845e521c2",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.9.3",
           "buildVersion": "18",
           "date": "2026-12-24T14:50:00Z",
