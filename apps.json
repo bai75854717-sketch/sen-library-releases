@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.15.2",
-          "buildVersion": "29",
-          "date": "2026-12-25T08:02:00Z",
-          "localizedDescription": "0.15.2：旋转不再重建 MPV surface，保留同一播放器实例；旋转时只更新 Metal layer 尺寸，并改用 gpu video output 以支持 live resize。不再因旋转重新加载视频。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.2/SenLibrary-0.15.2.ipa",
-          "size": 14507078,
-          "sha256": "17a80d19fefc7bdad12652c844447efea231b8814b0c79585ed70051e4c2bd84",
+          "version": "0.15.3",
+          "buildVersion": "30",
+          "date": "2026-12-25T08:14:00Z",
+          "localizedDescription": "0.15.3：旋转后更新 Metal layer 尺寸，并强制 MPV 视频输出重新配置（video track no/auto），让 MoltenVK 的 swapchain 读取新 drawableSize，修复旋转后画面缩到左下角；仍不重建 surface、不重新 loadfile。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.3/SenLibrary-0.15.3.ipa",
+          "size": 14507845,
+          "sha256": "f0bd80fdedc78b020464264425630bde1e965227cc294ca37531092d9e924aaf",
           "minOSVersion": "16.0"
         }
       ]
