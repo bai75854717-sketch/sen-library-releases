@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.16.4",
-          "buildVersion": "44",
-          "date": "2026-12-25T10:46:00Z",
-          "localizedDescription": "0.16.4：修复点击进度条回退再加载；修复有进度再次播放时先显示第一帧。原生 AVPlayer 在保存位置 seek 完成前隐藏画面；进度跳转期间保持目标进度。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.16.4/SenLibrary-0.16.4.ipa",
-          "size": 14525517,
-          "sha256": "ac7a71a6f234ba955238b7eec52e2b80d402fd049cf88fa9b4ee07b6799f970d",
+          "version": "0.17.1",
+          "buildVersion": "46",
+          "date": "2026-12-25T11:06:00Z",
+          "localizedDescription": "0.17.1：播放器整体迁移到 KSPlayer + FFmpeg。移除 MPVKit/libmpv。MP4/MOV 优先 KSAVPlayer，MKV/WMV 等由 KSMEPlayer + AVSampleBufferDisplayLayer 播放，旋转统一由 KSPlayer 原生显示层处理。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.17.1/SenLibrary-0.17.1.ipa",
+          "size": 14451504,
+          "sha256": "1cf50fa727345cfe891df9696d6112452ca698d8275801c6de32fc7042651204",
           "minOSVersion": "16.0"
         }
       ]
