@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.19.2",
-          "buildVersion": "56",
-          "date": "2026-12-25T12:38:00Z",
-          "localizedDescription": "0.19.2：FFmpeg 缩略图接入，覆盖 WMV/MKV/AVI 等非 AVPlayer 格式。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.19.2/SenLibrary-0.19.2.ipa",
-          "size": 14561477,
-          "sha256": "a870ce982588cd0ca0eccb2fe1df3d379d773408b22b5d4d22dc1683bd995b01",
+          "version": "0.19.3",
+          "buildVersion": "57",
+          "date": "2026-12-25T12:45:00Z",
+          "localizedDescription": "0.19.3：进度条拖动显示缩略图 HUD；MPVKit autofit 旋转补丁。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.19.3/SenLibrary-0.19.3.ipa",
+          "size": 14545186,
+          "sha256": "f496347615ea1312c213a6c5214e7e164abf951e4878bbbad379ebc5afae0188",
           "minOSVersion": "16.0"
         }
       ]
