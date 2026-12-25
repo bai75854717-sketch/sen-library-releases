@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.20.0",
-          "buildVersion": "60",
-          "date": "2026-12-25T13:00:00Z",
-          "localizedDescription": "0.20.0：App 内播放器已删除，点击影片调用 SenPlayer 播放。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.20.0/SenLibrary-0.20.0.ipa",
-          "size": 1034856,
-          "sha256": "8c0287a3ebb09774148fb16ed2c45cbe1a70eb032dd80089fbe3a13a491566c9",
+          "version": "0.20.1",
+          "buildVersion": "61",
+          "date": "2026-12-25T13:20:00Z",
+          "localizedDescription": "0.20.1：女优/文件夹页面改版，封面头图 + 两列海报 + 继续观看 + 排序。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.20.1/SenLibrary-0.20.1.ipa",
+          "size": 1076661,
+          "sha256": "185596c87a524359aa20e6dfa5ceed77c0104d07cb4096146e0acc27b592b34f",
           "minOSVersion": "16.0"
         }
       ]
