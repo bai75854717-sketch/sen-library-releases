@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.19.3",
-          "buildVersion": "57",
-          "date": "2026-12-25T12:45:00Z",
-          "localizedDescription": "0.19.3：进度条拖动显示缩略图 HUD；MPVKit autofit 旋转补丁。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.19.3/SenLibrary-0.19.3.ipa",
-          "size": 14545186,
-          "sha256": "f496347615ea1312c213a6c5214e7e164abf951e4878bbbad379ebc5afae0188",
+          "version": "0.19.4",
+          "buildVersion": "58",
+          "date": "2026-12-25T12:50:00Z",
+          "localizedDescription": "0.19.4：MPV 改走本地稀疏磁盘缓存代理，缩略图复用本地缓存；保留 autofit 旋转补丁。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.19.4/SenLibrary-0.19.4.ipa",
+          "size": 14579863,
+          "sha256": "c6c4b00e7081e2078624e7b325f1f15b9861efa9f4145034f244446ee0c08720",
           "minOSVersion": "16.0"
         }
       ]
