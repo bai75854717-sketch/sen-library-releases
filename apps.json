@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.17.6",
-          "buildVersion": "51",
-          "date": "2026-12-25T11:45:00Z",
-          "localizedDescription": "0.17.6：MP4 恢复原生 AVPlayer 修复 4K 卡顿；新增进度条左上视频信息（分辨率/FPS/码率/编码）；暂停与上下集移动到进度条下方；进度条独立一行。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.17.6/SenLibrary-0.17.6.ipa",
-          "size": 14488739,
-          "sha256": "0e33395212d46f4d9317fe30fa6d48787e59e143e2f004847b4ea2412e5eb24d",
+          "version": "0.18.1",
+          "buildVersion": "53",
+          "date": "2026-12-25T12:07:00Z",
+          "localizedDescription": "0.18.1：本地 HTTP 预缓存代理（512MB 预读、磁盘缓存）；进度条增加已缓存范围；拖动到对应时间点按需生成缩略图，MP4 用 AVAssetImageGenerator，其他格式用 FFmpeg，缩略图落盘缓存。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.18.1/SenLibrary-0.18.1.ipa",
+          "size": 14534617,
+          "sha256": "30fcbdc737a0de8cf897ee94cf04ac9debf848c597cc83f57e69161349f60485",
           "minOSVersion": "16.0"
         }
       ]
