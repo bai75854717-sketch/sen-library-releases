@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.15.11",
-          "buildVersion": "38",
-          "date": "2026-12-25T09:37:00Z",
-          "localizedDescription": "0.15.11：修复系统旋转快照不包含 CAMetalLayer 导致视频不随 UI 旋转的问题。关闭 framebufferOnly 和 masksToBounds，让旋转快照可以采样视频 drawable；保留 gpu-next、autofit external resize、后台恢复。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.11/SenLibrary-0.15.11.ipa",
-          "size": 14501836,
-          "sha256": "0fee52ea17e6a530cbcded0162af12c477ce956709620f1f5426caaa5adc992e",
+          "version": "0.15.12",
+          "buildVersion": "39",
+          "date": "2026-12-25T09:47:00Z",
+          "localizedDescription": "0.15.12：用普通 UIImageView 承载旋转快照，让视频画面真正进入系统旋转动画；旋转结束后恢复实时 mpv 画面。保留 gpu-next、autofit external resize、后台恢复和字幕/音轨功能。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.12/SenLibrary-0.15.12.ipa",
+          "size": 14504943,
+          "sha256": "187a2807fe92beebc5e624a71b48147145e58765e990d731d4a3f84b7014f64b",
           "minOSVersion": "16.0"
         }
       ]
