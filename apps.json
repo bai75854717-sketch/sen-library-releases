@@ -18,13 +18,13 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.15.1",
-          "buildVersion": "28",
-          "date": "2026-12-25T07:46:00Z",
-          "localizedDescription": "0.15.1：修复横屏切换后重建播放器时 loadfile 参数缺少索引，导致 start=1 被当成 index、报 invalid parameter 和播放失败的问题。保留旧 Privé + libmpv 版本。",
-          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.1/SenLibrary-0.15.1.ipa",
-          "size": 14512375,
-          "sha256": "1cf6ddff2eead7a80557da635e63f1d522a9d167ae77081c3e0e5796a61f3314",
+          "version": "0.15.2",
+          "buildVersion": "29",
+          "date": "2026-12-25T08:02:00Z",
+          "localizedDescription": "0.15.2：旋转不再重建 MPV surface，保留同一播放器实例；旋转时只更新 Metal layer 尺寸，并改用 gpu video output 以支持 live resize。不再因旋转重新加载视频。",
+          "downloadURL": "https://gh-proxy.com/https://github.com/bai75854717-sketch/sen-library-releases/releases/download/prive-0.15.2/SenLibrary-0.15.2.ipa",
+          "size": 14507078,
+          "sha256": "17a80d19fefc7bdad12652c844447efea231b8814b0c79585ed70051e4c2bd84",
           "minOSVersion": "16.0"
         }
       ]
