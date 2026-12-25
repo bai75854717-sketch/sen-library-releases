@@ -18,6 +18,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.14.0",
+          "buildVersion": "25",
+          "date": "2026-12-25T03:46:00Z",
+          "localizedDescription": "0.14.0 诊断版：播放器右上角菜单新增诊断信息，可复制 mpv 日志、加载错误、布局尺寸；播放失败时会保留具体错误。竖屏/横屏切换时重建 MPV surface，避免旧图层尺寸残留；hwdec 改为 auto-safe；20 秒以内视频不自动续播，减少短视频起播异常。这是诊断版，用于定位 11 秒视频、有封面视频和 ISO 问题。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary-0.14.0.ipa",
+          "size": 14500160,
+          "sha256": "b38e45c97e4dec54b4928489e29865efe05598b1e45f85b564508a40b612bb3c",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.13.2",
           "buildVersion": "24",
           "date": "2026-12-25T03:19:00Z",
