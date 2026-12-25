@@ -18,6 +18,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.15.0",
+          "buildVersion": "27",
+          "date": "2026-12-25T04:00:00Z",
+          "localizedDescription": "0.15.0 根据诊断日志修复：mpv 的 loadfile start 选项必须是整数，之前传入小数导致所有续播视频和旋转重建时直接报 invalid parameter；现改为整数秒。20 秒以内和时长未知的视频不走历史续播。横屏返回会等待竖屏切换完成再关闭播放器，避免先回到文件夹再旋转；保留诊断信息和旋转 surface 重建。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary-0.15.0.ipa",
+          "size": 14503126,
+          "sha256": "cc54e7e708d9b98bdde3c85e46b4daecf78fb39d61b3e4ae2c90cb6b35e8e5dc",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.14.1",
           "buildVersion": "26",
           "date": "2026-12-25T03:48:00Z",
