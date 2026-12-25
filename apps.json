@@ -18,6 +18,16 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.14.1",
+          "buildVersion": "26",
+          "date": "2026-12-25T03:48:00Z",
+          "localizedDescription": "0.14.1 诊断版：在播放错误页面也增加诊断按钮，播放失败时仍可复制 mpv 日志、错误码和布局信息。保留 0.14.0 的旋转重建 surface、hwdec auto-safe、短视频不续播和 ISO 云端转码路径。",
+          "downloadURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/SenLibrary-0.14.1.ipa",
+          "size": 14499673,
+          "sha256": "ac5f26f1ccc3ac0777e9e0e76707e62705cd6a3ba990903bbada8f3e00563ba7",
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.14.0",
           "buildVersion": "25",
           "date": "2026-12-25T03:46:00Z",
