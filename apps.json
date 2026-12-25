@@ -2,7 +2,7 @@
   "name": "Privé",
   "subtitle": "Privé updates",
   "description": "Private 115 media library",
-  "iconURL": "https://bai75854717-sketch.github.io/sen-library-releases/icon.png",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/icon.png",
   "tintColor": "#111111",
   "identifier": "com.yg.senlibrary.source",
   "version": 1,
@@ -13,7 +13,7 @@
       "developerName": "YG",
       "subtitle": "私人影音库",
       "localizedDescription": "Privé 私人 115 媒体库",
-      "iconURL": "https://bai75854717-sketch.github.io/sen-library-releases/icon.png",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bai75854717-sketch/sen-library-releases/main/icon.png",
       "tintColor": "#111111",
       "category": "utilities",
       "versions": [
